@@ -1,0 +1,243 @@
+@media screen and (max-width: 1024px) {
+  .container,
+  .navbar_container {
+    width: 90%; 
+  }
+
+  .hero-flexbox {
+    gap: 40px;
+    padding-top: 140px;
+    min-height: auto;
+    padding-bottom: 50px;
+  }
+
+  .hero_title h1 {
+    font-size: 52px;
+    line-height: 64px;
+  }
+
+  .main-img {
+    width: 100%;
+    height: auto;
+  }
+
+  .articles-flexbox {
+    gap: 30px;
+  }
+
+  .articles_main {
+    width: 60%;
+  }
+
+  .articles_menu {
+    width: 40%;
+  }
+
+  .articles_main_btn::before {
+    left: 15%;
+    width: 70%;
+  }
+}
+@media screen and (max-width: 768px) {
+
+    
+    .navbar_mobile_menu {
+        display: block;
+        font-weight: 800;
+        font-size: 14px;
+        padding: 6px 12px;
+        border: 2px solid #000;
+        background-color: #ffd15b; 
+        box-shadow: 2px 2px 0px #000;
+        cursor: pointer;
+    }
+    .navbar_flexbox {
+        position: relative; 
+        justify-content: space-between;
+        padding: 12px 20px;
+    }
+
+    .navbar_btn {
+        display: block; 
+    }
+
+    .navbar_sections {
+        display: block; 
+        position: absolute;
+        top: 100%; 
+        right: 20px;
+        background: #fff;
+        border: 3px solid #000;
+        box-shadow: 5px 5px 0px #000;
+        border-radius: 0.5rem;
+        padding: 15px;
+        width: 200px;
+        z-index: 999;
+        opacity: 0;
+        transform: translateY(-10px);
+        pointer-events: none; 
+        transition: all 0.3s ease;
+    }
+
+
+    .navbar_sections ul {
+        flex-direction: column;
+        gap: 12px;
+    }
+    
+    .navbar_sections ul li {
+        justify-content: flex-start;
+    }
+
+    .navbar_mobile_menu:hover + .navbar_sections,
+    .navbar_sections:hover {
+        opacity: 1;
+        transform: translateY(5px);
+        pointer-events: auto;
+    }
+
+  .hero-flexbox {
+    flex-direction: column-reverse;
+    gap: 30px;
+    text-align: center;
+  }
+
+  .hero_title,
+  .hero_img {
+    width: 100%;
+  }
+
+  .hero_title .span {
+    display: inline-block;
+  }
+
+  .hero_title h1 {
+    font-size: 40px;
+    line-height: 52px;
+  }
+
+  .hero_title p {
+    font-size: 18px;
+    line-height: 26px;
+  }
+
+  .hero_title_btn {
+    justify-content: center;
+  }
+
+  .articles-flexbox {
+    flex-direction: column;
+  }
+
+  .articles_main,
+  .articles_menu {
+    width: 100%;
+  }
+
+  .articles_main_header h2 {
+    font-size: 32px;
+    line-height: 36px;
+  }
+
+  .articles_main_card .cards {
+    flex-direction: column;
+    padding: 20px;
+  }
+
+  .cards .cards_img {
+    width: 100%;
+    margin-bottom: 15px;
+  }
+
+  .cards .cards_info {
+    width: 100%;
+  }
+
+  .cards_info h3 {
+    font-size: 20px;
+    line-height: 26px;
+  }
+
+  .cards_info_footer {
+    flex-wrap: wrap;
+    gap: 10px;
+  }
+
+  .articles_main_btn::before {
+    left: 5%;
+    width: 90%;
+  }
+
+  .authors_flexbox {
+    flex-direction: column;
+    gap: 40px;
+  }
+
+  .authors_header h2 {
+    font-size: 36px;
+    line-height: 42px;
+  }
+
+  .Community_flexbox {
+    flex-direction: column;
+    gap: 40px;
+  }
+
+  .Community_become,
+  .Community_comments {
+    width: 100%;
+  }
+
+  .Community_header h2 {
+    font-size: 36px;
+    line-height: 42px;
+  }
+
+  .Community_become h3 {
+    font-size: 28px;
+    line-height: 34px;
+  }
+
+  .Community_comments {
+    padding: 20px;
+  }
+  .footer_header {
+    flex-direction: column;
+    gap: 40px;
+    padding-bottom: 40px;
+  }
+
+  .footer_header_main,
+  .footer_header_categories,
+  .footer_header_subscibe {
+    width: 100%;
+  }
+  .footer_footer {
+    flex-direction: column;
+    gap: 20px;
+    text-align: center;
+  }
+}
+@media screen and (max-width: 480px) {
+  .hero_title h1 {
+    font-size: 32px;
+    line-height: 42px;
+  }
+
+  .hero_title_btn {
+    flex-direction: column;
+    width: 100%;
+  }
+
+  .hero_title_btn1 button,
+  .hero_title_btn2 button {
+    width: 100%;
+    justify-content: center;
+  }
+
+  .articles_main_header {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 15px;
+  }
+}
